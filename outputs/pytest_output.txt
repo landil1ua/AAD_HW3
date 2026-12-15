@@ -1,0 +1,36 @@
+D:\programming\neoversity_homeworks\AI\.venv\Lib\site-packages\pytest_asyncio\plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- D:\programming\neoversity_homeworks\AI\.venv\Scripts\python.exe
+rootdir: D:\programming\neoversity_homeworks\AI\finance-advisor-agent
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0, langsmith-0.16.12, platformdirs-4.15.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 21 items
+
+tests/test_hitl.py::test_graph_pauses_before_transfer PASSED             [  4%]
+tests/test_hitl.py::test_approve_executes_transfer PASSED                [  9%]
+tests/test_hitl.py::test_reject_does_not_execute PASSED                  [ 14%]
+tests/test_knowledge.py::test_knowledge_base_has_enough_documents PASSED [ 19%]
+tests/test_plan_execute.py::test_should_continue PASSED                  [ 23%]
+tests/test_plan_execute.py::test_replan_decision_consistency PASSED      [ 28%]
+tests/test_react.py::test_react_loop PASSED                              [ 33%]
+tests/test_react.py::test_guard_max_steps PASSED                         [ 38%]
+tests/test_react.py::test_guard_timeout_during_llm_call PASSED           [ 42%]
+tests/test_react.py::test_guard_repeat_detection PASSED                  [ 47%]
+tests/test_schemas.py::test_compound_interest_valid PASSED               [ 52%]
+tests/test_schemas.py::test_compound_interest_bad_frequency PASSED       [ 57%]
+tests/test_schemas.py::test_currency_normalized_and_checked PASSED       [ 61%]
+tests/test_schemas.py::test_unknown_ticker PASSED                        [ 66%]
+tests/test_schemas.py::test_iban_bad_format PASSED                       [ 71%]
+tests/test_schemas.py::test_transfer_same_accounts PASSED                [ 76%]
+tests/test_schemas.py::test_transfer_limit PASSED                        [ 80%]
+tests/test_tools.py::test_compound_interest PASSED                       [ 85%]
+tests/test_tools.py::test_loan_payment PASSED                            [ 90%]
+tests/test_tools.py::test_loan_payment_zero_rate PASSED                  [ 95%]
+tests/test_tools.py::test_currency_rate PASSED                           [100%]
+
+============================= 21 passed in 1.64s ==============================
